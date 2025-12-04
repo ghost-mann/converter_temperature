@@ -62,9 +62,17 @@ int main() {
 
         else if (choice == 4) {
             double kelvin;
-            cout << "Wha"
+            cout << "What is the temperature in Kelvin: ";
+            cin >> kelvin;
+            double celsius = kelvin - 273.15;
+            cout << "Result: " << kelvin << " K = " <<
+            celsius << "degrees C\n\n";
         }
 
+        else if (choice == 5) {
+            cout << "Goodbye!\n";
+            break;
+        }
 
 
 
