@@ -51,7 +51,21 @@ int main() {
                 <<kelvin << "K\n\n";
         }
 
-        
+        else if (choice == 3) {
+            double fahrenheit;
+            cout << "Enter temperature in Fahrenheit: ";
+            cin >> fahrenheit;
+            double celsius = (fahrenheit - 32) * 5.0 / 9.0;
+            cout << "Result: " << fahrenheit << "degrees F = "
+            << celsius << "degrees C\n\n";
+        }
+
+        else if (choice == 4) {
+            double kelvin;
+            cout << "Wha"
+        }
+
+
 
 
     }
