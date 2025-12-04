@@ -41,6 +41,18 @@ int main() {
             << fahrenheit << "degrees F\n";
         }
 
+        else if (choice == 2) {
+            double celsius;
+            cout << "Enter temperature in Celsius: ";
+            cin >> celsius;
+
+            double kelvin = celsius + 273.15;
+            cout << "Result: " << celsius << " degrees C = "
+                <<kelvin << "K\n\n";
+        }
+
+        
+
 
     }
 }
