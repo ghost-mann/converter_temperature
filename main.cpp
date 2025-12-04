@@ -17,6 +17,30 @@ public:
         cout << "Pick a number from the options above!";
     }
 
-}
+};
 
-;
+int main() {
+    TemperatureConverter converter;
+    int choice;
+
+    while (true) {
+
+        converter.showMenu();
+        cin >> choice; 
+        cout << "\n";
+
+
+    
+        if (choice == 1) {
+            double celsius;
+            cout << "Enter temperature in Celsius: ";
+            cin >> celsius;
+
+            double fahrenheit = celsius * 9.0 / 5.0 + 32;
+            cout << "Result: " << celsius << "degrees C = "
+            << fahrenheit << "degrees F\n";
+        }
+
+
+    }
+}
